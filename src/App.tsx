@@ -135,7 +135,7 @@ export default function App() {
                             <header className="flex items-center justify-between gap-3 mb-4 lg:mb-6">
                                    <div className="min-w-0">
                                           <h1 className="text-3xl font-bold tracking-tight text-[#4A1259]">
-                                                 Alerta Yape
+                                                 NotiYape
                                           </h1>
                                           <p className="text-xs text-stone-500 flex items-center gap-1.5 mt-0.5">
                                                  <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500 animate-pulse" />
