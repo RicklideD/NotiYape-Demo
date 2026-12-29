@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Control Yape Demo</string>
+    <string name="title_activity_main">Control Yape Demo</string>
+    <string name="package_name">com.yape.notificaciones.demo</string>
+    <string name="custom_url_scheme">com.yape.notificaciones.demo</string>
+</resources>
