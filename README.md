@@ -1,7 +1,5 @@
-Aquí tienes el **`README.md`** enfocado en cómo funciona la **versión de producción** (el problema, el flujo real, los retos técnicos en Android y las herramientas), aclarando de forma breve que este repositorio público es la demo para poder probar la app sin datos reales ni servidores:
 
-```markdown
-# Alerta Yape
+# NotiYape
 
 Sistema web y móvil (Android) que detecta pagos de Yape en tiempo real, los guarda en un historial diario y los anuncia automáticamente por voz.
 
@@ -85,4 +83,3 @@ pnpm build && npx cap sync android
 ```
 *(Si Android Studio muestra un error de compatibilidad con Gradle 9, en `android/gradle/wrapper/gradle-wrapper.properties` usa `gradle-8.13-all.zip`).*
 
-```
