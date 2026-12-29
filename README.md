@@ -64,7 +64,7 @@ App Web / APK (muestra el historial y anuncia el pago por voz)
 ## Cómo probar la demo
 
 ### Descargar APK (Android)
-Puede descargar la última versión compilada desde [Releases](https://github.com/RicklideD/NotiYape/releases/latest).
+Puede descargar la última versión compilada desde [Releases](https://github.com/RicklideD/NotiYape-Demo/releases/latest).
 
 *(En celulares Xiaomi/Redmi es normal que aparezca el escaneo de seguridad una vez al instalar un APK externo).*
 
